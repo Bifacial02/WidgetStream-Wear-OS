@@ -85,9 +85,8 @@ Verify that the accessibility service is enabled and that "Extend Unlock" / "Sma
 The commuter train widget appears empty (e.g., "no items in favorites").
 As of version 0.9.0, "soft" synchronization—triggered when swiping to the tile—no longer resets the widget list or overwrites the last valid display state with a temporary empty screen. If the widget on your phone's home screen shows an empty list, open it once on your phone to refresh its cache.
 
-Project structure
+**Project structure**
 :mobile — smartphone application (WearSync-Phone, Android 8.0+ / API 26+)
-
 :wear — application and system Tile for the watch (WearSync-Watch, Wear OS 3.0+ / API 30+)
 
 
@@ -182,7 +181,6 @@ Android иногда отключает службу спецвозможнос�
 Пустое состояние в виджете электричек (например, «в избранном ничего нет»).
 Начиная с v0.9.0 мягкая синхронизация при свайпе на карточку не сбрасывает список виджета и не перезаписывает последний валидный кадр временным пустым экраном. Если сам виджет на рабочем столе телефона показывает пустой список — откройте его один раз на телефоне, чтобы он обновил кэш.
 
-Структура проекта
+**Структура проекта**
 :mobile — приложение для смартфона (WearSync-Phone, Android 8.0+ / API 26+)
-
 :wear — приложение и системная карточка Tile для часов (WearSync-Watch, Wear OS 3.0+ / API 30+)
