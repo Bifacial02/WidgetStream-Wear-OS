@@ -1,5 +1,95 @@
-# WearSync
+EN
+**Current version:** `0.9.0`
 
+**WearSync** brings widgets and shortcuts from your Android smartphone directly to a **Wear OS** system Tile. You can swipe through them without opening an app, and interact with specific buttons within a widget with precise touch targeting.
+
+It’s perfect for things like intercom controls, digital keys, public transit (commuter trains), weather, and other widgets—all while your phone stays in your pocket.
+
+---
+
+## Features
+
+- **Live Widget & Shortcut Mirroring** — Displays the current content of your smartphone widgets on your watch via the Wearable Data Layer.
+- **Tile-Based Control** — Swipe through widgets using `◀ / ▶` buttons directly within the Tile carousel, without needing to launch the main app on your watch.
+- **Precise Touch Mapping (1:1)** — The app extracts the exact coordinates of buttons and elements from the widget’s layout on your phone, ensuring that individual buttons (e.g., "building entrance" vs. "street gate") remain distinct and clickable. Tapping the Tile header opens a full-screen view, allowing you to interact with any part of the widget interface.
+- **"Pocket-Friendly" Interaction** — When you tap a widget on your watch (if enabled for that specific widget), your phone briefly wakes its screen at minimum brightness. If **Extend Unlock / Smart Lock** is active, it bypasses the lock screen, performs the tap, and turns the screen off again after approximately **2.8 seconds**.
+- **Compact Design** — You can stack two narrow widgets one above the other on a single watch screen.
+- **Material You Styling** — The interface on both your smartphone and watch automatically adapts to your system’s color palette. - **Protection against empty frames** — when performing a "soft" update of widgets containing dynamic lists (e.g., train schedules), the previously saved schedule is not overwritten by transient states such as "loading" or "no items in favorites."
+
+---
+
+## System Requirements
+
+| Device | Requirements |
+| --- | --- |
+| **Smartphone** | Android 8.0+ (API 26+) |
+| **Watch** | Wear OS 3.0+ (API 30+) |
+| **Connectivity** | Both devices must be paired with each other |
+
+> **Important:** Both APKs (`:mobile` and `:wear`) must share the same `applicationId` (`com.wearsync.bridge`) and **must be the exact same version**. Furthermore, they must be signed with the same key; otherwise, the Android system will not permit data exchange between the phone and the watch.
+
+---
+## Installing Pre-built APKs (from the Releases section)
+
+Download the two files from the latest release in the **Releases** section:
+- `WearSync-Phone-release.apk` — for your smartphone
+- `WearSync-Watch-release.apk` — for your watch
+
+### 1. Installation on the smartphone
+1. Transfer `WearSync-Phone-release.apk` to your phone (or download it directly from the release page).
+2. Open the file and, if prompted, grant permission to install apps from unknown sources.
+3. Wait for the installation to complete, then launch **WearSync**.
+
+### 2. Installation on the watch (choose the method that works best for you)
+
+**Preparation on the watch (required for both methods):**
+1. Go to **Settings → System → About → Versions**.
+2. Tap **Build number** 7 times to enable Developer Options.
+3. Navigate to **Settings → Developer options**. 4. Enable **ADB debugging** and **Wi-Fi debugging** (or **Wireless debugging**).
+5. Ensure that your smartphone/PC and the watch are connected to the **same Wi-Fi network**, and note the watch's **IP address and port**.
+
+#### Option A: Without a PC (via smartphone)
+1. Install **Bugjaeger**, **Wear Installer 2**, or **WearPlay** from the Google Play Store on your smartphone.
+2. Connect to the watch's IP address and port within the app (confirm the debugging request on the watch screen).
+3. Select `WearSync-Watch-release.apk` and install it on the watch.
+
+#### Option B: From a computer (via ADB)
+```bash
+adb connect <WATCH_IP>:<PORT>
+adb install WearSync-Watch-release.apk
+```
+**Initial Setup**
+**On the smartphone**
+Open WearSync and grant the necessary permissions:
+Display over other apps (SYSTEM_ALERT_WINDOW) — required for background content updates and waking the screen while in "pocket mode."
+Notifications (POST_NOTIFICATIONS) — required for the background synchronization service and as a fallback for waking the screen in "pocket mode" (using `USE_FULL_SCREEN_INTENT`).
+Accessibility → WearSync: Screen-off in pocket — a lightweight service that does not read screen content (`canRetrieveWindowContent="false"`). It is used to bypass background launch restrictions on Android 14–16, perform a "soft" swipe when "Extend Unlock" is active, and turn the screen back off after approximately 2.8 seconds.
+Ignore battery optimizations — ensures the system does not terminate the background synchronization process. Optional — Extend Unlock (Smart Lock): in your Android settings, designate your watch as a trusted device so that commands issued while your phone is in your pocket (such as unlocking an intercom-controlled door) can be executed without requiring a PIN.
+Next:
+Tap to add a widget or shortcut, then select the items you need (e.g., intercom, commuter trains, weather).
+For widgets that require interaction while the device is in your pocket (such as an intercom or digital keys), enable "Pocket mode for clicks."
+For narrow widgets, you can enable "Compact size" to display two widgets side-by-side on a single page.
+**On your watch**
+Long-press the watch face (or swipe until you reach the option to add tiles).
+Add the "WearSync Widgets" tile.
+Cycle through your widgets directly within the tile using the ◀ / ▶ buttons, and tap the desired controls. To interact with a specific point on a widget, tap the tile's header.
+
+**Troubleshooting common issues**
+The phone no longer turns off its screen or bypasses the lock screen after an update.
+Android sometimes disables accessibility services when an APK is updated. Go to Settings → Accessibility → WearSync: Screen-off in pocket and re-enable it.
+The watch does not detect widgets from the phone.
+Ensure that both APKs are signed with the same key, the devices are paired, and WearSync is excluded from battery optimization on your phone.
+The lock screen is not bypassed when the intercom button is pressed.
+Verify that the accessibility service is enabled and that "Extend Unlock" / "Smart Lock" is configured (if your phone uses a PIN or pattern lock). Android prevents third-party apps from bypassing a PIN on a secured, locked screen.
+The commuter train widget appears empty (e.g., "no items in favorites").
+As of version 0.9.0, "soft" synchronization—triggered when swiping to the tile—no longer resets the widget list or overwrites the last valid display state with a temporary empty screen. If the widget on your phone's home screen shows an empty list, open it once on your phone to refresh its cache.
+
+Project structure
+:mobile — smartphone application (WearSync-Phone, Android 8.0+ / API 26+)
+:wear — application and system Tile for the watch (WearSync-Watch, Wear OS 3.0+ / API 30+)
+
+
+RU
 **Текущая версия:** `0.9.0`
 
 **WearSync** переносит виджеты и ярлыки с Android-смартфона прямо на системную карточку (Tile) часов **Wear OS** — с перелистыванием без открытия приложения и точными кликами по отдельным кнопкам виджета.
@@ -28,10 +118,9 @@
 | **Часы** | Wear OS 3.0+ (API 30+) |
 | **Связь** | Оба устройства сопряжены между собой |
 
-> **Важно:** оба APK (`:mobile` и `:wear`) имеют одинаковый `applicationId` (`com.wearsync.bridge`) и **обязательно должны быть подписаны одним и тем же ключом**. Без совпадения подписи система Android не разрешит обмен данными между телефоном и часами.
+> **Важно:** оба APK (`:mobile` и `:wear`) имеют одинаковый `applicationId` (`com.wearsync.bridge`) и **обязательно должны быть одной версии**. Без совпадения подписи система Android не разрешит обмен данными между телефоном и часами.
 
 ---
-
 ## Установка готовых APK (из раздела Releases)
 
 Скачайте два файла из последнего релиза в разделе **Releases**:
