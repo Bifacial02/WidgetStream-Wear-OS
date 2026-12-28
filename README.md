@@ -1,4 +1,4 @@
-![Uploading image.png…]()
+<img width="512" height="512" alt="media_6db645ea69690d05feed4d924dd92bb8" src="https://github.com/user-attachments/assets/9b8af960-b698-42b2-bd8e-12e61658d544" />
 
 EN\
 **Current version:** `0.9.0`
