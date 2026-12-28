@@ -7,7 +7,7 @@ It’s perfect for things like intercom controls, digital keys, public transit (
 
 ---
 
-## Features\
+## Features
 - **Live Widget & Shortcut Mirroring** — Displays the current content of your smartphone widgets on your watch via the Wearable Data Layer.
 - **Tile-Based Control** — Swipe through widgets using `◀ / ▶` buttons directly within the Tile carousel, without needing to launch the main app on your watch.
 - **Precise Touch Mapping (1:1)** — The app extracts the exact coordinates of buttons and elements from the widget’s layout on your phone, ensuring that individual buttons (e.g., "building entrance" vs. "street gate") remain distinct and clickable. Tapping the Tile header opens a full-screen view, allowing you to interact with any part of the widget interface.
@@ -17,7 +17,7 @@ It’s perfect for things like intercom controls, digital keys, public transit (
 
 ---
 
-## System Requirements\
+## System Requirements
 | Device | Requirements |
 | --- | --- |
 | **Smartphone** | Android 8.0+ (API 26+) |
@@ -33,7 +33,7 @@ Download the two files from the latest release in the **Releases** section:\
 - `WearSync-Phone-release.apk` — for your smartphone
 - `WearSync-Watch-release.apk` — for your watch
 
-### 1. Installation on the smartphone\
+### 1. Installation on the smartphone
 1. Transfer `WearSync-Phone-release.apk` to your phone (or download it directly from the release page).
 2. Open the file and, if prompted, grant permission to install apps from unknown sources.
 3. Wait for the installation to complete, then launch **WearSync**.
@@ -46,12 +46,12 @@ Download the two files from the latest release in the **Releases** section:\
 3. Navigate to **Settings → Developer options**. 4. Enable **ADB debugging** and **Wi-Fi debugging** (or **Wireless debugging**).
 5. Ensure that your smartphone/PC and the watch are connected to the **same Wi-Fi network**, and note the watch's **IP address and port**.
 
-#### Option A: Without a PC (via smartphone)\
+#### Option A: Without a PC (via smartphone)
 1. Install **Bugjaeger**, **Wear Installer 2**, or **WearPlay** from the Google Play Store on your smartphone.
 2. Connect to the watch's IP address and port within the app (confirm the debugging request on the watch screen).
 3. Select `WearSync-Watch-release.apk` and install it on the watch.
 
-#### Option B: From a computer (via ADB)\
+#### Option B: From a computer (via ADB)
 ```bash
 adb connect <WATCH_IP>:<PORT>
 adb install WearSync-Watch-release.apk
@@ -94,7 +94,7 @@ RU\
 
 ---
 
-## Возможности\
+## Возможности
 - **Живое зеркалирование виджетов и ярлыков** — отображение актуального содержимого виджетов со смартфона на часах через Wearable Data Layer.
 - **Управление прямо на карточке (Tile)** — листайте виджеты кнопками `◀ / ▶` прямо в карусели циферблата, без запуска основного приложения на часах.
 - **Точечные зоны нажатий (1:1)** — координаты реальных кнопок и строк извлекаются из иерархии виджета на телефоне, чтобы отдельные кнопки (например, подъезд / улица) не слипались в одну общую зону. При нажатии на заголовок карточки открывается полноэкранный режим для клика в любую точку изображения.
@@ -105,7 +105,7 @@ RU\
 
 ---
 
-## Системные требования\
+## Системные требования
 | Устройство | Требования |
 | --- | --- |
 | **Смартфон** | Android 8.0+ (API 26+) |
@@ -121,7 +121,7 @@ RU\
 - `WearSync-Phone-release.apk` — для смартфона
 - `WearSync-Watch-release.apk` — для часов
 
-### 1. Установка на смартфон\
+### 1. Установка на смартфон
 1. Перенесите `WearSync-Phone-release.apk` на телефон (или скачайте напрямую со страницы релиза).
 2. Откройте файл и при запросе разрешите установку из неизвестных источников.
 3. Дождитесь завершения установки и запустите **WearSync**.
@@ -135,12 +135,12 @@ RU\
 4. Включите **Отладка по ADB** и **Отладка по Wi-Fi** (или **Беспроводная отладка**).
 5. Убедитесь, что смартфон / ПК и часы подключены к **одной Wi-Fi сети**, и запомните **IP-адрес и порт** часов.
 
-#### Вариант А: Без ПК (через смартфон)\
+#### Вариант А: Без ПК (через смартфон)
 1. Установите на смартфон **Bugjaeger** или **Wear Installer 2** или **WearPlay** из Google Play.
 2. Подключитесь в приложении к IP-адресу и порту часов (подтвердите запрос отладки на экране часов).
 3. Выберите `WearSync-Watch-release.apk` и установите на часы.
 
-#### Вариант Б: С компьютера (через ADB)\
+#### Вариант Б: С компьютера (через ADB)
 ```bash
 adb connect <IP_ЧАСОВ>:<ПОРТ>
 adb install WearSync-Watch-release.apk
