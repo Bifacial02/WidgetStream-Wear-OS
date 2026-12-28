@@ -1,4 +1,5 @@
 EN
+
 **Current version:** `0.9.0`
 
 **WearSync** brings widgets and shortcuts from your Android smartphone directly to a **Wear OS** system Tile. You can swipe through them without opening an app, and interact with specific buttons within a widget with precise touch targeting.
@@ -90,6 +91,7 @@ Project structure
 
 
 RU
+
 **Текущая версия:** `0.9.0`
 
 **WearSync** переносит виджеты и ярлыки с Android-смартфона прямо на системную карточку (Tile) часов **Wear OS** — с перелистыванием без открытия приложения и точными кликами по отдельным кнопкам виджета.
