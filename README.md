@@ -87,6 +87,7 @@ As of version 0.9.0, "soft" synchronization—triggered when swiping to the tile
 
 Project structure
 :mobile — smartphone application (WearSync-Phone, Android 8.0+ / API 26+)
+
 :wear — application and system Tile for the watch (WearSync-Watch, Wear OS 3.0+ / API 30+)
 
 
@@ -183,4 +184,5 @@ Android иногда отключает службу спецвозможнос�
 
 Структура проекта
 :mobile — приложение для смартфона (WearSync-Phone, Android 8.0+ / API 26+)
+
 :wear — приложение и системная карточка Tile для часов (WearSync-Watch, Wear OS 3.0+ / API 30+)
