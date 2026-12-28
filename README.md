@@ -92,9 +92,9 @@ For feedback: nshiptech@gmail.com
 
 ❤️Support the project:
 
-https://www.donationalerts.com/r/bifacial_
-usdt (TRC20) TMXwzynKYfC58wJyFfMkQtWAHKoe7egcqC
-BTC 14zZAZjv6b3b3ipzNihBCVKPuXuweqnMH8
+- https://www.donationalerts.com/r/bifacial_
+- usdt (TRC20) TMXwzynKYfC58wJyFfMkQtWAHKoe7egcqC
+- BTC 14zZAZjv6b3b3ipzNihBCVKPuXuweqnMH8
 
 RU\
 **Текущая версия:** `0.9.0`\
@@ -188,6 +188,6 @@ Android иногда отключает службу спецвозможнос�
 
 ❤️Ваша поддержка проекта:
 
-https://www.donationalerts.com/r/bifacial_
-usdt (TRC20) TMXwzynKYfC58wJyFfMkQtWAHKoe7egcqC
-BTC 14zZAZjv6b3b3ipzNihBCVKPuXuweqnMH8
+- https://www.donationalerts.com/r/bifacial_
+- usdt (TRC20) TMXwzynKYfC58wJyFfMkQtWAHKoe7egcqC
+- BTC 14zZAZjv6b3b3ipzNihBCVKPuXuweqnMH8
