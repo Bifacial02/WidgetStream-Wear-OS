@@ -88,7 +88,7 @@ As of version 0.9.0, "soft" synchronization—triggered when swiping to the tile
 :mobile — smartphone application (WearSync-Phone, Android 8.0+ / API 26+)\
 :wear — application and system Tile for the watch (WearSync-Watch, Wear OS 3.0+ / API 30+)
 
-For feedback: nshiptech@gmail.com
+**For feedback:** nshiptech@gmail.com
 
 ❤️Support the project:
 
@@ -185,6 +185,8 @@ Android иногда отключает службу спецвозможнос�
 **Структура проекта**\
 :mobile — приложение для смартфона (WearSync-Phone, Android 8.0+ / API 26+)\
 :wear — приложение и системная карточка Tile для часов (WearSync-Watch, Wear OS 3.0+ / API 30+)
+
+**Для обратной связи:** nshiptech@gmail.com
 
 ❤️Ваша поддержка проекта:
 
